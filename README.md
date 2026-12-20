@@ -4,6 +4,8 @@
 
 StudyBuddy AI is a document question-answering web app built with **retrieval-augmented generation (RAG)**. Upload lecture notes, a textbook chapter or any study document, then chat with it: the app retrieves the most relevant passages and uses an LLM to answer from that content, instead of guessing.
 
+▶️ **Live demo:** [devojeet12422.github.io/studybuddy.html](https://devojeet12422.github.io/studybuddy.html) — paste notes, ask questions, see source passages. (Browser demo uses extractive retrieval; the full app below adds PDF/DOCX upload and Groq LLM answers.)
+
 Built by [Devojeet Dey](https://github.com/devojeet12422) · [Portfolio](https://devojeet12422.github.io/)
 
 ---
@@ -87,7 +89,7 @@ StudyBuddy-AI/
 - [ ] Support multiple documents in one session
 - [ ] Swap TF-IDF for embedding-based retrieval and compare answer quality
 - [ ] Add flashcards / quiz generation from the uploaded material
-- [ ] Deploy a public live demo
+- [x] Deploy a public live demo
 
 ## 📄 Licence
 
