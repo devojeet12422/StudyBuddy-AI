@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Secrets — never commit API keys
+.env
+.streamlit/secrets.toml
+
+# Uploaded study material
+*.pdf
+*.docx
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
